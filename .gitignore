@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+*.tmp
+
+# Local data and generated files
+/archive/
+/data/raw/
+/data/features/
+/models/
+/submission/
+.ruff_cache/

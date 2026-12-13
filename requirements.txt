@@ -1,0 +1,18 @@
+# Python 3.12
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==22.0.0
+threadpoolctl==3.6.0
+
+# Models. Training and prediction require the CUDA build of PyTorch.
+torch==2.9.1
+catboost==1.2.10
+xgboost==3.2.0
+
+# Notebooks and plots
+matplotlib==3.10.0
+matplotlib-inline==0.2.1
+ipykernel==7.1.0
+
+# Tests
+pytest==9.0.2
